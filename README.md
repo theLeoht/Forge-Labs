@@ -1,11 +1,3 @@
-So you want a README for a Discord server that is basically your private coding war room… but secretly destined to become a public productivity empire.
-
-Fine. Let’s build it properly instead of slapping “welcome lol” at the top like most servers.
-
-Below is a clean, professional `README.md` you can drop straight into a GitHub repo for your server documentation.
-
-No personality injected. Just structure and clarity.
-
 ---
 
 # 🚀 Forge Labs – Project Management Discord Server
